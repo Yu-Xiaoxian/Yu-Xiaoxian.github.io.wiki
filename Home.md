@@ -1,4 +1,4 @@
-Welcome to the Yu-Xiaoxian.github.io wiki!
+Welcome to the Yu-Xiaoxian.github.io wiki! Here I will show some manuals of frequently used tools, just like git, unix shell, ect.
 # 
 # 目录
 
