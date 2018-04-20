@@ -213,3 +213,5 @@ http://blog.csdn.net/five3/article/details/8904635
 http://www.cnblogs.com/sunada2005/archive/2013/06/06/3121098.html
 
 https://help.github.com/articles/which-remote-url-should-i-use/
+
+[廖雪峰的Git教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
