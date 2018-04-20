@@ -29,24 +29,24 @@ sudo apt-get install git
 ssh-keygen -t rsa -C “email@email.com”
 ```
 **然后一直按回车键（一共三下）。**
-这里的邮箱地址不知道可不可以随便填，我使用的是公司为git注册的公用邮箱 git@zhenrobot.com可以使用，所以建议没整明白之前暂时使用这个邮箱。这个密钥生成后存放在主目录Home下的 /.ssh/id_rsa.pub文件里:
+这里的邮箱地址可以随便设置。这个密钥生成后存放在主目录Home下的 /.ssh/id_rsa.pub文件里:
 ```shell
-gedit ~/.ssh/id_rsa.pub
+cat ~/.ssh/id_rsa.pub
 ```
-打开该文件后复制所有，然后从网页进入我们的GitHub（我这里也是使用公共账号git@zhenrobot.com，一样，暂时使用这个账号上传）登录后进入Account Setting -> SSH Key里，然后点添加新的SSH KEY，把之前生成的密钥复制粘贴过去并保存。**推荐title使用统一编号，如AGV-5，代表5号车新车依次排号，这样就不会搞混了。**
+复制所有，然后从网页登录自己的GitHub，进入Account Setting -> SSH Key里，然后点添加新的SSH KEY，把之前生成的密钥粘贴过去并保存。
 
 3.	完成后可以使用命令行进行验证：
 ```shell
 ssh -T git@github.com
 ```
-连接成功的话会出现Hi zhenrobot! You've successfully authenticated, but GitHub does not provide shell access
+连接成功的话会出现Hi <user_name>! You've successfully authenticated, but GitHub does not provide shell access
 ## 
 
 ## 三、	使用git下载项目
 
 下载已有的项目非常简单，只需要在GitHub的<>code页面里找到clone or download的tab，因为我们是private的repo，所以默认使用的是Clone with SSH，因为SSH比HTTP更安全，所以我们就使用SSH来克隆我们的项目。复制了GitHub网页提供的SSH地址后，打开终端，cd到想要放置的文件夹下，然后执行：
 ```shell
-git clone git@github.com:ZhenRobotics/ZROS.git
+git clone git@github.com:yu-xiaoxian/yu-xiaoxian.github.io.git
 ```
 完成后就下载完毕了。
 
@@ -65,8 +65,8 @@ _**commit的引号里简单描述一下上传了什么，一定要加上，并�
 git config --global user.name 'yourname'
 git config --global user.email 'youremail@address.com'
 
-# for example git config --global user.name 'zhiyong.liu'
-# for example git config --global user.name 'zhiyong.liu@zhenrobot.com'
+# for example git config --global user.name 'xiaoxian'
+# for example git config --global user.name 'self@yu-xiaoxina.me'
 ```
 
 修改代码之后: 
@@ -135,16 +135,12 @@ git push -u ZROS master					        # push我们的修改
 ```
 如果在remote add提示错误，尝试使用git remote set-url代替git remote add。
 
-如果在push提示错误，尝试先git pull ZROS master一下。
-
-**我们已经上传代码至ZROS，所有想要尝试千万别把我们的代码覆盖了。**
-
 在项目**上传本地文件夹**完毕的情况下，我们可以使用
 ```shell
-git pull ZROS master
+git pull origin master
 git add -A     
 git commit -m "the changes"
-git push ZROS master
+git push origin master
 ```
 进行修改的上传。
 ## 
