@@ -1,1 +1,1 @@
-[空空如也](about:blank)
+[空空如也](https://about:blank)
